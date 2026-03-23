@@ -1,6 +1,6 @@
 # 🚀 Smart Personal Todo Manager (MERN Stack)
 
-A full-stack **MERN (MongoDB, Express, React, Node.js)** application designed to help users efficiently manage their daily tasks with advanced features like authentication, priority management, filtering, and progress tracking.
+A full-stack **MERN (MongoDB, Express, React, Node.js)** application designed to help users efficiently manage their daily tasks with advanced features like authentication, priority management,, filtering, and progress tracking.
 
 ---
 
