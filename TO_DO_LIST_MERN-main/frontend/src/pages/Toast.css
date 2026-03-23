@@ -1,0 +1,38 @@
+:root {
+  --color-dark: #1A120B;
+  --color-tan: #3C2A21;
+  --color-beige: #D5CEA3;
+  --color-cream: #E5E5CB;
+}
+
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  animation: slideIn 0.5s ease, fadeOut 0.5s ease 2.5s forwards;
+  z-index: 2000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  color: var(--color-dark);
+}
+
+.toast.success {
+  background-color: var(--color-beige);
+}
+
+.toast.error {
+  background-color: #ff4d4f;
+  color: #fff;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; transform: translateX(100%); }
+}
